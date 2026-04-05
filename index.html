@@ -1,0 +1,37 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <link rel="stylesheet" href="index.css" />
+    <script defer src="index.js" type="module"></script>
+    <title>Online Diyet Danisan Formu</title>
+  </head>
+  <body>
+    <h1>Online Diyet Danisan Formu</h1>
+    <form class="client-form">
+      <input
+        type="text"
+        id="ad-soyad"
+        placeholder="Ad-Soyad"
+        minlength="2"
+        required
+      />
+      <input
+        type="date"
+        id="dogum-tarihi"
+        placeholder="Dogum Tarihi"
+        required
+      />
+      <input
+        type="number"
+        id="agirlik"
+        placeholder="Guncel vucut agirligi"
+        required
+      />
+      <input type="number" id="boy" placeholder="Boy (m)" required />
+      <input type="text" id="rahatsizlik" placeholder="Rahatsizlik" required />
+      <button type="submit" class="send-button">Gönder</button>
+    </form>
+  </body>
+</html>
